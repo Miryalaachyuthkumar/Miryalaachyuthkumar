@@ -1,5 +1,43 @@
-# 💫 About Me:
-# Hi, I'm Achyuth Kumar 👋<br><br>🎓 Computer Science Engineering (CSE) undergraduate passionate about software development, problem-solving, and cloud technologies.<br><br>## About Me<br><br>* 💻 Currently learning Data Structures & Algorithms in Java.<br>* 🌐 Exploring Full-Stack Development.<br>* ☁️ Interested in Cloud Computing, DevOps, and AWS.<br>* 🚀 Focused on building strong problem-solving skills through coding practice and real-world projects.<br>* 📚 Continuously improving my knowledge of computer science fundamentals and software engineering.<br><br>## Technical Skills<br><br>* **Languages:** Java, C, Python<br>* **Core CS:** Data Structures & Algorithms, Object-Oriented Programming<br>* **Web:** HTML, CSS, JavaScript, React (Learning)<br>* **Cloud & DevOps:** AWS (Learning), Git, GitHub<br>* **Database:** SQL, PostgreSQL<br><br>## Currently Working On<br><br>* Solving DSA problems consistently on LeetCode.<br>* Building full-stack projects.<br>* Strengthening Java programming fundamentals.<br>* Learning cloud and DevOps concepts.<br><br>## Goals<br><br>* Become a skilled software engineer with strong problem-solving abilities.<br>* Contribute to open-source projects.<br>* Build scalable and impactful software solutions.<br><br>## Connect With Me<br><br>* GitHub: https://github.com/Miryalaachyuthkumar<br>* LinkedIn: *(Add your LinkedIn profile here)*<br>* Email: *(Add your professional email here)*<br><br>> "Keep learning, keep building, and keep improving."<br>
+# Hi, I'm Achyuth Kumar 👋
+
+🎓 Computer Science Engineering (CSE) undergraduate passionate about software development, problem-solving, and cloud technologies.
+
+## About Me
+
+* 💻 Currently learning Data Structures & Algorithms in Java.
+* 🌐 Exploring Full-Stack Development.
+* ☁️ Interested in Cloud Computing, DevOps, and AWS.
+* 🚀 Focused on building strong problem-solving skills through coding practice and real-world projects.
+* 📚 Continuously improving my knowledge of computer science fundamentals and software engineering.
+
+## Technical Skills
+
+* **Languages:** Java, C, Python
+* **Core CS:** Data Structures & Algorithms, Object-Oriented Programming
+* **Web:** HTML, CSS, JavaScript, React (Learning)
+* **Cloud & DevOps:** AWS (Learning), Git, GitHub
+* **Database:** SQL, PostgreSQL
+
+## Currently Working On
+
+* Solving DSA problems consistently on LeetCode.
+* Building full-stack projects.
+* Strengthening Java programming fundamentals.
+* Learning cloud and DevOps concepts.
+
+## Goals
+
+* Become a skilled software engineer with strong problem-solving abilities.
+* Contribute to open-source projects.
+* Build scalable and impactful software solutions.
+
+## Connect With Me
+
+* GitHub: https://github.com/Miryalaachyuthkumar
+* LinkedIn: *(Add your LinkedIn profile here)*
+* Email: *(Add your professional email here)*
+
+> "Keep learning, keep building, and keep improving."
 
 
 ## 🌐 Socials:
