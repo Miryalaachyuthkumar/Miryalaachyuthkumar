@@ -34,8 +34,8 @@
 ## Connect With Me
 
 * GitHub: https://github.com/Miryalaachyuthkumar
-* LinkedIn: *(Add your LinkedIn profile here)*
-* Email: *(Add your professional email here)*
+* LinkedIn: 
+* Email: 2400030005hte@gmail.com
 
 > "Keep learning, keep building, and keep improving."
 
